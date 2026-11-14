@@ -39,6 +39,10 @@
 		{
 			"name": "homework_2.5",
 			"path": "../homework_2.5"
+		},
+		{
+			"name": "homework_2.6",
+			"path": "../homework_2.6"
 		}
 	],
 	"settings": {}
