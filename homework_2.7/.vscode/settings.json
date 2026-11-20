@@ -1,0 +1,19 @@
+{
+    "idf.currentSetup": "/Users/vitaliyoskalenko/.espressif/v6.1/esp-idf",
+    "idf.flashType": "UART",
+    "idf.monitorBaudRate": "115200",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+    "idf.port": "/dev/tty.wchusbserial5C371895251",
+    "idf.customExtraVars": {
+        "IDF_TARGET": "esp32s3"
+    },
+    "clangd.path": "/Users/vitaliyoskalenko/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=/Users/vitaliyoskalenko/Documents/PlatformIO/Projects/homework_2.7/build"
+    ]
+}
